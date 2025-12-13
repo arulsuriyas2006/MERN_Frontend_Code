@@ -5,7 +5,7 @@ const About = () => {
   return (
     <div>
       <Nav/>
-      <h1>hi about component</h1>
+      <h1>Hi This is about component</h1>
     </div>
   )
 }
