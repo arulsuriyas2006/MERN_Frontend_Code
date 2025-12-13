@@ -40,7 +40,7 @@ const EditDetails = async(id)=>{
     fetchStudentDetails();
   },[])
   return (
-    <div className='student-Details-container'>
+    <div>
       <Nav/>
       <table className='table my-5'>
         <thead>
