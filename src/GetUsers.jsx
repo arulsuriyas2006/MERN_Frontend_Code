@@ -12,7 +12,7 @@ const GetUsers = () => {
 
   const fetchStudentDetails = async ()=>{
     try{
-     const res  = await axios.get('http://localhost:5000/api/getallstudents')
+     const res  = await axios.get('https://mern-backend-code.onrender.com/api/getallstudents')
       await setStudentDetails(res.data.allStudentDetails);
       console.log(res.data.allStudentDetails)
       toast.success('fetch student details successfully')
@@ -22,7 +22,7 @@ const GetUsers = () => {
   }
 const deleteDetails = async(id)=>{
   try{
-  const res = await axios.delete(`http://localhost:5000/api/deletestudent/${id}`)
+  const res = await axios.delete(`https://mern-backend-code.onrender.com/api/deletestudent/${id}`)
    console.log(id);
    console.log(res.data)
    fetchStudentDetails();

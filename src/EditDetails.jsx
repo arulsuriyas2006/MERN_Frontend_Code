@@ -13,7 +13,7 @@ const EditDetails = () => {
     const getstudent = async()=>{
         try{
         console.log("in getstduent method")
-        const  res = await axios.get(`http://localhost:5000/api/getstudent/${id}`)
+        const  res = await axios.get(`https://mern-backend-code.onrender.com/api/getstudent/${id}`)
          console.log(res);
          console.log(res.data);
          console.log(res.data.userid)
@@ -27,7 +27,7 @@ const EditDetails = () => {
     const handleEdit =async (e)=>{
         e.preventDefault();
         try{
-          const res = await axios.put(`http://localhost:5000/api/updatestudent/${id}`,StudentDetails)
+          const res = await axios.put(`https://mern-backend-code.onrender.com/api/updatestudent/${id}`,StudentDetails)
           toast.success("successfully updated")
           setTimeout(()=>{
             navigate('/getuser')

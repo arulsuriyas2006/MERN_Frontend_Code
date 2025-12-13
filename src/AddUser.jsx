@@ -23,7 +23,7 @@ const AddUser = () => {
        try{
         e.preventDefault();
         console.log(StudentDetails)
-       const res = await axios.post('http://localhost:5000/api/addstudent',StudentDetails)
+       const res = await axios.post('https://mern-backend-code.onrender.com/api/addstudent',StudentDetails)
        console.log(StudentDetails);
        toast.success(res.data.message)
        setStudentDetails({
